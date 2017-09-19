@@ -29,4 +29,4 @@ I've decided to upload this code, because of two reasons:
 ![Time, date and calendar week](https://raw.githubusercontent.com/mihail-milev/SingleHandWatch2/master/SingleHandWatch2.png)
 
 # The first project
-Check out the first project [here](https://raw.githubusercontent.com/mihail-milev/SingleHandWatch/).
+Check out the first project [here](https://github.com/mihail-milev/SingleHandWatch/).
